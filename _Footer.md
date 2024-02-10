@@ -1,0 +1,1 @@
+国内Laser-induced T jump做的人很少，只找到05年中国科学院大学王渭池做过，CV在单晶电极的研究上做了很多值得借鉴的工作，红外工作大多涉及CO分子，与CO stripping和CO charge displacement结合，使用IR的深度不如Osawa，EIS及Raman可以简单👀
